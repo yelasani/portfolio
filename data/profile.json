@@ -1,0 +1,229 @@
+{
+  "name": "Kailash Yelasani",
+  "headline": "Site Reliability Engineer | Distributed Systems | Cloud Platform Engineering",
+  "location": "Washington, DC",
+  "email": "yelasanikailash7@gmail.com",
+  "github": "https://github.com/yelasani",
+  "linkedin": "https://linkedin.com/kailashyelasani",
+  "intro": "Building reliable Kubernetes platforms, observable distributed systems, and repeatable cloud infrastructure.",
+  "summary": "Site Reliability and Cloud Platform Engineer with 10+ years of technology experience, including 7+ years supporting Kubernetes environments and production platforms. Experience across AWS EKS, Terraform, Terragrunt, GitOps, observability, incident response, and infrastructure automation.",
+  "highlights": [
+    {
+      "value": "10+",
+      "label": "Years in technology"
+    },
+    {
+      "value": "7+",
+      "label": "Years with Kubernetes"
+    },
+    {
+      "value": "300 GiB",
+      "label": "Production storage migration"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Comcast Corporation",
+      "title": "Software Engineer / Site Reliability Engineer",
+      "dates": "Nov 2019 – Present",
+      "location": "Washington, DC",
+      "bullets": [
+        "Engineer and operate multi-environment AWS EKS platforms using Terraform and Terragrunt across clusters and AWS accounts.",
+        "Maintain Helm components, Flux CD delivery patterns, and environment-specific GitOps configuration.",
+        "Operate observability capabilities using Prometheus, Grafana Cloud, Thanos, VictoriaMetrics, Elasticsearch, Kibana, and Vector.",
+        "Migrated Prometheus storage from EFS to 300 GiB EBS, preserving 30 days of historical data with approximately six minutes of metrics interruption.",
+        "Built Redis clusters on AWS EC2 using Ansible; applied IAM/OIDC least-privilege access for EKS workloads."
+      ]
+    },
+    {
+      "company": "Vyzer Solutions, Inc.",
+      "title": "Software Developer / DevOps Engineer",
+      "dates": "Aug 2018 – Nov 2019",
+      "location": "Texas, USA",
+      "bullets": [
+        "Provisioned highly available AWS infrastructure with Terraform and CloudFormation.",
+        "Automated configuration and releases using Ansible, Jenkins, Docker, Python, and Bash.",
+        "Implemented AWS Lambda integrations with DynamoDB, S3, and API Gateway."
+      ]
+    },
+    {
+      "company": "Amazon Development Center India Pvt. Ltd.",
+      "title": "Build / Release Engineer",
+      "dates": "Oct 2015 – Jun 2016",
+      "location": "Hyderabad, India",
+      "bullets": [
+        "Supported UNIX and Java application release workflows, Jenkins CI, and Puppet configuration on RHEL."
+      ]
+    },
+    {
+      "company": "24[7] Customer Service Pvt. Ltd.",
+      "title": "Release & Cloud Operations",
+      "dates": "Aug 2014 – Oct 2015",
+      "location": "Hyderabad, India",
+      "bullets": [
+        "Supported releases, AWS-hosted infrastructure, cloud migration, and operational automation."
+      ]
+    },
+    {
+      "company": "TATA Business Support Services Limited",
+      "title": "Linux Operations Engineer",
+      "dates": "May 2012 – May 2013",
+      "location": "Hyderabad, India",
+      "bullets": [
+        "Installed, patched, monitored, and troubleshot RHEL servers and core Linux services."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "category": "Cloud & Kubernetes",
+      "items": [
+        "AWS EKS",
+        "EC2",
+        "VPC",
+        "IAM/OIDC",
+        "EBS",
+        "EFS",
+        "S3",
+        "Kubernetes",
+        "Docker"
+      ]
+    },
+    {
+      "category": "Infrastructure & Delivery",
+      "items": [
+        "Terraform",
+        "Terragrunt",
+        "Ansible",
+        "Helm",
+        "Flux CD",
+        "GitOps",
+        "Jenkins",
+        "CI/CD"
+      ]
+    },
+    {
+      "category": "Observability & Reliability",
+      "items": [
+        "Prometheus",
+        "Grafana Cloud",
+        "Thanos",
+        "VictoriaMetrics",
+        "Elasticsearch",
+        "Kibana",
+        "Vector",
+        "Incident response",
+        "Capacity planning"
+      ]
+    },
+    {
+      "category": "Programming & Data",
+      "items": [
+        "Python",
+        "Java",
+        "Bash",
+        "Redis",
+        "REST APIs",
+        "Linux",
+        "S3-backed services"
+      ]
+    }
+  ],
+  "familiarity": [
+    "Kafka",
+    "Hadoop",
+    "Spark",
+    "Cassandra",
+    "HDFS",
+    "Aerospike",
+    "Snowflake",
+    "MySQL",
+    "PostgreSQL"
+  ],
+  "cases": [
+    {
+      "number": "01",
+      "tag": "Storage & Observability",
+      "title": "Production Prometheus Storage Migration",
+      "description": "Migrated production Prometheus storage from EFS to a 300 GiB EBS volume while preserving 30 days of historical data and limiting metrics interruption to approximately six minutes. Validated targets, rules, historical queries, and TSDB integrity.",
+      "stack": [
+        "Prometheus",
+        "EFS",
+        "EBS",
+        "Kubernetes"
+      ]
+    },
+    {
+      "number": "02",
+      "tag": "Platform Engineering",
+      "title": "Multi-Environment AWS EKS Platforms",
+      "description": "Operate shared development and production EKS platforms using Terraform and Terragrunt, with reusable Helm components and Flux CD GitOps delivery patterns.",
+      "stack": [
+        "AWS EKS",
+        "Terraform",
+        "Terragrunt",
+        "Helm",
+        "Flux CD"
+      ]
+    },
+    {
+      "number": "03",
+      "tag": "Reliability Engineering",
+      "title": "Distributed Observability Systems",
+      "description": "Maintain dashboards, alerting, telemetry routing, access, retention, and capacity planning across metrics and logging platforms.",
+      "stack": [
+        "Prometheus",
+        "Grafana",
+        "Thanos",
+        "VictoriaMetrics",
+        "Vector"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "k8s-doctor",
+      "description": "Offline, evidence-based Kubernetes Pod diagnostics from a single JSON file.",
+      "url": "https://github.com/yelasani/k8s-doctor",
+      "label": "Original public repository"
+    },
+    {
+      "title": "kubernetes-demo",
+      "description": "Forked Kubernetes demonstration repository, included as a learning reference.",
+      "url": "https://github.com/yelasani/kubernetes-demo",
+      "label": "Forked repository"
+    }
+  ],
+  "education": [
+    {
+      "degree": "M.S. Computer Science",
+      "school": "Southern Illinois University Carbondale",
+      "dates": "2016–2018",
+      "detail": "GPA 4.0; department scholarship"
+    },
+    {
+      "degree": "Bachelor of Technology",
+      "school": "Jawaharlal Nehru University, Hyderabad, India",
+      "dates": "2010–2014",
+      "detail": ""
+    }
+  ],
+  "publication": {
+    "title": "Economizing Sensor Data with Vehicle Platooning",
+    "description": "Conference thesis project focused on reducing sensor communication overhead in connected vehicle platoons."
+  },
+  "resumes": [
+    {
+      "label": "SRE Resume",
+      "file": "resumes/sre.pdf"
+    },
+    {
+      "label": "Backend Resume",
+      "file": "resumes/backend.pdf"
+    },
+    {
+      "label": "Distributed Systems Resume",
+      "file": "resumes/distributed-systems.pdf"
+    }
+  ]
+}
